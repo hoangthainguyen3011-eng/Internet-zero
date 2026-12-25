@@ -1,7 +1,7 @@
 # INTERNET-ZERO — Agents 020–040
 
-Local-first, zero-dependency, defensive cybersecurity learning modules.
+Repository initialized for the INTERNET-ZERO Agents 020–040 bundle.
 
-The complete original bundle is available in `internet-zero-agents-020-040.zip`. Extract it to access the original directory structure and run the included verification scripts.
+The original bundle contains local-first, zero-dependency defensive cybersecurity learning modules, documentation, offline labs, and verification scripts.
 
-See the archive for the full project contents.
+**Upload status:** The source archive has not yet been added. No project files beyond this README are currently committed.
